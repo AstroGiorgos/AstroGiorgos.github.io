@@ -1,7 +1,7 @@
 ---
 title: "PhD student wins 3rd place in competitive data challenge!"
 date: "2026-02-04"
-tags: ["research", "TDE"]
+tags: ["research", "TDE", "PhD"]
 excerpt: "My PhD student Sigrid Nissen ranked 3rd among 895 participants in a machine-learning challenge on astronomical transient classification."
 ---
 

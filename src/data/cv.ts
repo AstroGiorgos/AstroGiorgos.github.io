@@ -1,11 +1,17 @@
 import type { Experience, Education, Skill, Publication } from '../types/cv'
 
 export const experiences: Experience[] = [
+    {
+      title: 'Researcher',
+      company:
+        'DARK, Niels Bohr Institute – University of Copenhagen',
+      time: '2026 - present',
+    },
   {
     title: 'Senior Researcher',
     company:
       'DTU Space – Technical University of Denmark',
-    time: '2018 - present',
+    time: '2018 - 2026',
   description:'(equivalent to Associate Professor)'
   },
   {

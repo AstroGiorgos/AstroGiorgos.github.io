@@ -1,7 +1,7 @@
 export const profile = {
 	fullName: 'Giorgos Leloudas',
 	title: 'Senior Researcher',
-	institute: 'DTU Space',
+	institute: 'DARK',
     sidebarLabel: "Dr. Giorgos Leloudas",
 	author_name: '', // Author name to be highlighted in the papers section
 	research_areas: [
